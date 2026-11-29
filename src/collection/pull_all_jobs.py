@@ -2,7 +2,7 @@ import requests
 import pandas as pd
 from bs4 import BeautifulSoup
 
-sources_df = pd.read_csv("sources.csv")
+sources_df = pd.read_csv("data/sources.csv")
 active_sources = sources_df[sources_df["active"] == True]
 
 all_jobs = []
