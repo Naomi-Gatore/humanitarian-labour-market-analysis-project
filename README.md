@@ -30,7 +30,7 @@ The project explores five research areas:
 | SmartRecruiters (Amref Health Africa) | Official public API | 8 |
 | DevNet Jobs | Web scraping (BeautifulSoup) | about 628 |
 
-In total about 690 postings were collected. After cleaning, the final dataset has **530 postings and 12 columns**. USA for UNHCR was added to the source registry but returned no postings.
+In total 688 postings were collected. After cleaning, the final dataset has **530 postings and 12 columns**. USA for UNHCR was added to the source registry but returned no postings.
 
 ## Responsible data collection
 
